@@ -5,7 +5,7 @@
 
 # ---------- фронтенд ----------
 # версия Node та же, что в mise.toml
-FROM node:24.22.2-slim AS frontend
+FROM node:24.22.3-slim AS frontend
 WORKDIR /app/frontend
 COPY frontend/package.json frontend/package-lock.json ./
 RUN --mount=type=cache,target=/root/.npm npm ci
